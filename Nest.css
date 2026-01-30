@@ -1,0 +1,207 @@
+div{
+    /* background-color: white; */
+    margin-top: 25px;
+ }
+#main-nav{
+    /* display: flex; */
+}
+#navbarScroll{
+    margin-left: 30;
+    align-items: center;
+    padding-bottom: 30px;
+}
+#navbarScroll,li{
+    padding-left: 50px;
+
+}
+ #contact-btn {
+    display: inline-block;
+    background-color: #0d6efd; /* Bootstrap blue */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px; /* curved borders */
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    
+  }
+
+  #contact-btn:hover {
+    background-color: #0b5ed7;
+    color: #ffffff;
+  }
+  #Contact{
+    padding-left: 250px;
+
+  }
+  .carousel-inner{
+    height: 30rem;
+    width: 75%;
+    margin: 0;
+  }
+.card{
+  margin-left: 15px;
+}
+
+  .footer-link {
+    color: #000;
+    text-decoration: none;
+  }
+
+  .footer-link:hover {
+    color: #0d6efd;
+    text-decoration: underline;
+  }
+
+  .social-icon {
+    color: #000;
+    font-size: 1.4rem;
+    margin: 0 10px;
+    transition: color 0.3s, transform 0.3s;
+  }
+
+  .social-icon:hover {
+    color: #0d6efd;
+    transform: translateY(-4px);
+  }
+
+  footer {
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+ .page-header {
+      background: linear-gradient(to right, #0d6efd, #0a58ca);
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .section-padding {
+      padding: 60px 0;
+    }
+
+    .footer-link {
+      color: #000;
+      text-decoration: none;
+    }
+
+    .footer-link:hover {
+      color: #0d6efd;
+      text-decoration: underline;
+    }
+
+    .social-icon {
+      color: #000;
+      font-size: 1.4rem;
+      margin: 0 10px;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .social-icon:hover {
+      color: #0d6efd;
+      transform: translateY(-4px);
+    }
+
+    footer {
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    .page-header {
+      background: linear-gradient(to right, #198754, #0d6efd);
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .section-padding {
+      padding: 60px 0;
+    }
+
+    .footer-link {
+      color: #000;
+      text-decoration: none;
+    }
+
+    .footer-link:hover {
+      color: #0d6efd;
+      text-decoration: underline;
+    }
+
+    .social-icon {
+      color: #000;
+      font-size: 1.4rem;
+      margin: 0 10px;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .social-icon:hover {
+      color: #0d6efd;
+      transform: translateY(-4px);
+    }
+
+    footer {
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    }
+  .page-header {
+      background: linear-gradient(to right, #6f42c1, #0d6efd);
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+    .section-padding { padding: 60px 0; }
+    .footer-link { color: #000; text-decoration: none; }
+    .footer-link:hover { color: #0d6efd; text-decoration: underline; }
+    .social-icon {
+      color: #000; font-size: 1.4rem; margin: 0 10px;
+      transition: color 0.3s, transform 0.3s;
+    }
+    .social-icon:hover { color: #0d6efd; transform: translateY(-4px); }
+    footer { box-shadow: 0 -2px 10px rgba(0,0,0,0.1); }
+
+    
+    .page-header {
+      background: linear-gradient(to right, #198754, #20c997);
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+    .section-padding { padding: 60px 0; }
+  
+
+
+    .page-header {
+      background: linear-gradient(to right, #0dcaf0, #0d6efd);
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .section-padding {
+      padding: 60px 0;
+    }
+
+    .footer-link {
+      color: #000;
+      text-decoration: none;
+    }
+
+    .footer-link:hover {
+      color: #0d6efd;
+      text-decoration: underline;
+    }
+
+    .social-icon {
+      color: #000;
+      font-size: 1.4rem;
+      margin: 0 10px;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .social-icon:hover {
+      color: #0d6efd;
+      transform: translateY(-4px);
+    }
+
+    footer {
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    }
